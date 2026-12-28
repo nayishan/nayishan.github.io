@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip | escape }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="alternate" type="application/rss+xml" title="PostgreSQL in English" href="{{ '/feed.xml' | absolute_url }}">
+</head>
+<body>
+<header><a href="{{ '/' | relative_url }}"><b>MJ</b> {{ site.title }}</a>
+<nav><a href="{{ '/about/' | relative_url }}">About</a><a href="{{ site.profile }}">GitHub</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></nav></header>
+<main>
+{% if page.title %}<h1>{{ page.title | escape }}</h1>{% endif %}
+{% if page.date %}<small>{{ page.date | date: "%B %-d, %Y" }} · {{ site.title }}</small>{% endif %}
+{{ content }}
+</main>
+<footer><a href="mailto:{{ site.email }}">{{ site.email }}</a> · {{ site.chinese_name }}</footer>
+</body>
+</html>

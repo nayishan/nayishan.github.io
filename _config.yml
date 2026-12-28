@@ -1,0 +1,14 @@
+title: Mingwei Jia
+chinese_name: 贾明伟
+email: i@nayishan.top
+profile: https://github.com/nayishan
+umbra: https://github.com/nayishan/postgre_umbra/tree/active-slot-three-buckets-no-root-fold-unlogged-map
+rfc: https://www.postgresql.org/message-id/b563183f-1c5a-4e1f-99fa-2f7b2b83538d.i%40nayishan.top
+description: Notes on PostgreSQL internals and AI infrastructure by Mingwei Jia.
+url: https://nayishan.github.io
+baseurl: ""
+timezone: Asia/Shanghai
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+exclude: [README.md]
