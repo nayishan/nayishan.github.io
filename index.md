@@ -3,7 +3,7 @@ layout: default
 ---
 <h1>{{ site.title | escape }} <span lang="zh">{{ site.chinese_name | escape }}</span></h1>
 
-I work on PostgreSQL internals and AI infrastructure. I study how transactions, storage, and write-ahead logging interact during checkpoints and crash recovery.
+I work on PostgreSQL internals and AI infrastructure.
 
 ## Articles
 
