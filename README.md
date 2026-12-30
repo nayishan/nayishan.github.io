@@ -14,7 +14,8 @@ layout: default
 title: "Notes on WAL"
 date: 2027-01-05 09:00:00 +0800
 lang: en
-categories: [postgresql-en]
+category: knowledge
+tags: [postgresql]
 ---
 The first paragraph appears on the home page.
 
@@ -23,7 +24,9 @@ The first paragraph appears on the home page.
 Write the rest here.
 ```
 
-首段作为首页摘要。日期使用上海时间，未来文章需要在日期到达后重新构建。英文 PostgreSQL 文章使用 `postgresql-en` 分类，RSS 自动收录该分类最新 20 篇全文。中文文章可用 `lang: zh-CN` 和 `categories: [postgresql-zh]`。代码块用三个反引号围起，在开头标明 sql、c 等语言。表格可参考首篇文章。
+首段作为首页摘要。日期使用上海时间，未来文章需要在日期到达后重新构建。每篇文章只选一个分类，技术研究、学习笔记和知识分享用 `category: knowledge`，生活、旅行、会议经历和个人感悟用 `category: life`。首页自动按发布时间倒序展示并支持筛选。
+
+英文 PostgreSQL 文章使用 `lang: en` 和 `tags: [postgresql]`，RSS 自动收录最新 20 篇符合条件的全文。其他主题可省略该标签，中文文章使用 `lang: zh-CN`。代码块用三个反引号围起，在开头标明 sql、c 等语言。表格可参考首篇文章。
 
 ## 图片与简介
 

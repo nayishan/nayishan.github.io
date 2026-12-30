@@ -3,7 +3,7 @@ layout: default
 title: "第一次申请加拿大签证（一）：材料准备与在线申请"
 date: 2026-12-30 00:00:00 +0800
 lang: zh-CN
-categories: [travel-zh]
+category: life
 excerpt: 为参加 PGConf.dev 2027，我第一次申请加拿大访客签证，记录从获取会议邀请函到在线提交申请的过程。
 ---
 > 记录时间：2026 年 12 月 30 日  

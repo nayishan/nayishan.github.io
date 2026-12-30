@@ -2,7 +2,8 @@
 layout: default
 title: Rethinking Full Page Writes in PostgreSQL
 date: 2026-12-28 00:00:00 +0800
-categories: [postgresql-en]
+category: knowledge
+tags: [postgresql]
 lang: en
 ---
 A single row update can put an entire page into WAL. Could we keep a recoverable copy in the data file instead? I built Umbra to explore that question.
