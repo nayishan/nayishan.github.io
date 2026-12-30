@@ -18,7 +18,7 @@ h2 { margin-top:2em; font-size:1.45em; }
 h3 { margin:.25em 0; font-size:1.25em; }
 .filters:not([hidden]) { display:flex; flex-wrap:wrap; gap:clamp(20px,4vw,32px); }
 .filters button {
-  background:none; border:0; padding:0 12px; min-height:48px; cursor:pointer;
+  background:none; border:0; padding:0 12px; min-width:48px; min-height:48px; cursor:pointer;
   font:inherit; font-size:17px; font-weight:500; color:#26394a;
 }
 .filters button:hover { color:$accent; }
